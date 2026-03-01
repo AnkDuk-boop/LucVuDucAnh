@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Sliding Puzzle Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>SLIDING PUZZLE GAME</h1>
+
+  <!-- NÚT BẮT ĐẦU Ở TRÊN >!-->
+  <div class="top-control">
+    <button id="startBtn">Bắt đầu</button>
+  </div>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+    <!-- GAME BOARD -->
+    <div class="game-area">
+      <div id="board" class="board"></div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="side-area">
+
+      <!-- TIMER -->
+      <div class="box">
+        <h2>ĐỒNG HỒ</h2>
+        <div class="timer">
+          ⏱ <span id="time">00:00</span>
+        </div>
+      </div>
+
+      <!-- HƯỚNG DẪN -->
+      <div class="box">
+        <h2>HƯỚNG DẪN DI CHUYỂN</h2>
+        <p>A / ← : Sang trái</p>
+        <p>D / → : Sang phải</p>
+        <p>W / ↑ : Lên</p>
+        <p>S / ↓ : Xuống</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- LỊCH SỬ Ở DƯỚI -->
+  <div class="history-section">
+    <h2>LỊCH SỬ LƯỢT CHƠI</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>STT</th>
+          <th>Bước</th>
+          <th>Thời gian</th>
+        </tr>
+      </thead>
+      <tbody id="historyBody"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
